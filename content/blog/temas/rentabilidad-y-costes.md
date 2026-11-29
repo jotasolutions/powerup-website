@@ -32,4 +32,5 @@ Un restaurante puede estar lleno y no ganar dinero. Para saber si es rentable ha
 5. [Cómo poner precio a un plato](/blog/como-poner-precio-a-un-plato), del coste al precio de carta.
 6. [El precio del menú del día](/blog/precio-menu-del-dia): cómo calcularlo y que sea rentable.
 7. [El coste de las bebidas](/blog/coste-de-bebidas) y cómo calcularlo.
-8. [Organigrama y coste de personal](/blog/organigrama-de-un-restaurante): cuánto cuesta de verdad cada puesto.
+8. [El ticket medio](/blog/ticket-medio-restaurante): cómo se calcula y cuál es normal.
+9. [Organigrama y coste de personal](/blog/organigrama-de-un-restaurante): cuánto cuesta de verdad cada puesto.
