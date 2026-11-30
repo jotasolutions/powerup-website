@@ -14,6 +14,8 @@ import { PostByline } from "../_components/PostByline"
 import { PostGrid, PostThumb } from "../_components/PostCards"
 import { AdvisorPromoSidebar } from "../_components/AdvisorPromo"
 import { BottomCta, InlineCta } from "../_components/PostCta"
+import { MidCta } from "../_components/MidCta"
+import { MobileCtaBar } from "../_components/MobileCtaBar"
 import styles from "../_components/prose.module.css"
 import { container } from "../_components/styles"
 import { TableOfContents } from "../_components/TableOfContents"
@@ -102,6 +104,7 @@ export default async function PostPage({ params }: Props) {
           <div className="flex min-w-0 max-w-[680px] flex-col gap-8 pt-12">
             {post.respuesta_corta && <ShortAnswer text={post.respuesta_corta} />}
             {post.puntos_clave && <KeyPoints items={post.puntos_clave} />}
+            <MidCta post={post} />
             <div className={styles.prose} dangerouslySetInnerHTML={{ __html: html }} />
             {post.faq && <FaqSection items={post.faq} />}
             {post.fuentes && <Sources items={post.fuentes} />}
@@ -133,6 +136,7 @@ export default async function PostPage({ params }: Props) {
         </section>
       )}
       <BottomCta post={post} />
+      <MobileCtaBar />
     </>
   )
 }

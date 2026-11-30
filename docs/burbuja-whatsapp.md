@@ -45,13 +45,20 @@ al bajar. Cómo:
 Mover el QR no servía: a la izquierda tapa los logos de clientes y la nota en pantallas de 1024 px, y
 arriba a la derecha choca con la tarjeta «Maridaje recomendado».
 
+**Se esconde con la barra del blog.** En los artículos, en móvil, la barra fija «Analizar mi carta»
+(`app/blog/_components/MobileCtaBar.tsx`) lleva su propio botón de WhatsApp. Mientras la barra está
+en pantalla pone `data-blog-bar` en `<html>` y la píldora se oculta por CSS
+(`[[data-blog-bar]_&]:invisible`). Si se cierra la barra con la ✕, la píldora vuelve. Fuera del blog
+nadie pone ese atributo, así que en el resto de la web no cambia nada.
+
 ## 3. Mensaje ya escrito
 
 El enlace abre WhatsApp con un texto según la página, para saber desde dónde escribe cada lead:
 
 - `/pricing`: «Hola, estoy viendo los precios de PowerUp Menu y tengo una duda»
 - `/pagina-web`: «Hola, me interesa la página web de PowerUp Menu»
-- blog: «Hola, estaba leyendo el blog de PowerUp Menu y tengo una pregunta»
+- blog: «Hola, estaba leyendo el blog de PowerUp Menu y tengo una pregunta» (también el botón de
+  la barra del blog, que usa `whatsappUrlFor`)
 - resto: «Hola, tengo una pregunta sobre PowerUp Menu» (`COMPANY.whatsappUrl`)
 
 ## 4. Medición

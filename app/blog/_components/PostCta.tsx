@@ -15,8 +15,9 @@ import type { Locale } from "@/lib/locale"
 // The CTA after each article, decided per article (never per theme): the carta digital by
 // default, Maestro when `destino_comercial: maestro`. `cta` only picks its form:
 //   soft          → text link
-//   medium/strong → banner (they look the same for now)
-// The Advisor card in the sidebar and the site menu keep the product on every article.
+//   medium/strong → banner, plus the compact CTA mid-article (MidCta); they look the same for now
+// The Advisor card in the sidebar, the mobile bar (MobileCtaBar) and the site menu keep the
+// product on every article.
 
 export function InlineCta({ post }: { post: Post }) {
   if (post.cta !== "soft") return null

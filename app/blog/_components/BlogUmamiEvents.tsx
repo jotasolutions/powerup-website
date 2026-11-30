@@ -12,6 +12,7 @@ declare global {
 function destination(event: string, label: string): string {
   if (label === "advisor") return "advisor"
   if (label === "maestro") return "maestro"
+  if (label === "whatsapp") return "whatsapp"
   if (event === "sign_up_click") return "alta"
   if (event === "example_menu_click") return "ejemplo"
   return event
