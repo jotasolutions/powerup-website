@@ -17,8 +17,9 @@ const TEAM_MEMBER = {
 // its own WhatsApp copy in home-copy.ts and no bubble yet.
 const HIDDEN_PATHS = ["/vende-mas", "/visibilidad", "/it", "/embed", "/colaboradores"]
 
-// The typed message tells whoever answers which page the lead was on.
-function whatsappUrlFor(pathname: string): string {
+// The typed message tells whoever answers which page the lead was on. The blog's mobile CTA bar
+// reuses it for its own WhatsApp button.
+export function whatsappUrlFor(pathname: string): string {
   if (pathname.startsWith("/pricing")) {
     return whatsappUrlWithText("Hola, estoy viendo los precios de PowerUp Menu y tengo una duda")
   }
@@ -38,7 +39,8 @@ const PATHS_WITH_QR = ["/"]
 
 /**
  * Floating WhatsApp contact: a pill with the face of the person who answers. It never opens by
- * itself. docs/burbuja-whatsapp.md explains it.
+ * itself. docs/burbuja-whatsapp.md explains it. While the blog's mobile CTA bar is on screen it
+ * marks <html data-blog-bar> and carries WhatsApp itself, so the pill hides; no other page sets it.
  */
 export function WhatsAppBubble() {
   const pathname = usePathname()
@@ -71,7 +73,7 @@ export function WhatsAppBubble() {
       aria-label={`Escribir a ${TEAM_MEMBER.name} por WhatsApp`}
       aria-hidden={steppedAside || undefined}
       tabIndex={steppedAside ? -1 : undefined}
-      className={`fixed right-4 bottom-[max(1rem,env(safe-area-inset-bottom))] z-30 flex items-center gap-3 rounded-full border border-slate-200 bg-white p-1.5 shadow-xl transition-[opacity,transform,box-shadow] duration-300 hover:shadow-2xl motion-reduce:transition-none sm:right-6 sm:bottom-6 sm:pr-5 ${
+      className={`fixed right-4 bottom-[max(1rem,env(safe-area-inset-bottom))] z-30 flex items-center gap-3 rounded-full border border-slate-200 bg-white p-1.5 shadow-xl transition-[opacity,transform,box-shadow] duration-300 hover:shadow-2xl motion-reduce:transition-none sm:right-6 sm:bottom-6 sm:pr-5 [[data-blog-bar]_&]:invisible [[data-blog-bar]_&]:opacity-0 ${
         steppedAside ? "pointer-events-none translate-y-3 opacity-0" : "translate-y-0 opacity-100"
       }`}
       {...trackAttrs(ANALYTICS_EVENTS.OUTBOUND_CLICK, { label: "whatsapp", location: "burbuja", linkUrl: href })}

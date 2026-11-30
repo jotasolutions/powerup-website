@@ -148,10 +148,13 @@ cambiar el contenedor.
   `data-cta-slot`. Los mismos clics siguen llegando a GA4 como hasta ahora.
 - **Nombre:** `cta-<sitio>-<destino>`, por ejemplo `cta-lateral-advisor`.
   - Sitios: `lateral` (tarjeta del Advisor de la columna), `final` (banner tras el artículo, de
-    PowerUp o de Maestro), `enlace-final` (artículos `soft`) y `hub` (tarjeta ancha del Advisor en
-    `/blog/tema/<tema>`).
+    PowerUp o de Maestro), `enlace-final` (artículos `soft`), `hub` (tarjeta ancha del Advisor en
+    `/blog/tema/<tema>`), `mitad` (tarjeta compacta tras la respuesta corta y los puntos clave,
+    `MidCta.tsx`; no sale en los `llm-first`) y `barra` (barra fija de abajo en móvil,
+    `MobileCtaBar.tsx`).
   - Destinos: `advisor` (abre el Advisor), `alta` (`sign_up_click`), `ejemplo`
-    (`example_menu_click`) y `maestro`. Cualquier otro sale con el nombre del evento de GA4.
+    (`example_menu_click`), `maestro` y `whatsapp` (el botón de WhatsApp de la barra). Cualquier
+    otro sale con el nombre del evento de GA4.
 - **Datos:** `slug` (la ruta tras `/blog/`) y `label`. Ningún dato personal.
 - **Un CTA nuevo en el blog** se mide en Umami con solo ponerlo dentro de un `data-cta-slot`.
 - **Lectura:** `herramientas/umami-blog.py`, en la carpeta del blog, apartado «Clics en CTA».
@@ -164,6 +167,8 @@ Salen del código y los comprobé en las páginas publicadas el 30-09.
 - menú: `nav` (el logo), `nav_desktop` y `nav_mobile`;
 - pie: `footer`;
 - burbuja flotante de WhatsApp (todas las páginas menos las landings de campaña): `burbuja`;
+- blog, CTA nuevos: `blog-mitad` (tarjeta a mitad del artículo) y `blog-barra` (barra fija en
+  móvil: el Advisor y el botón de WhatsApp, `label: whatsapp`);
 - home: `hero`, `vende-mas`, `atrae-gente`, `conoce-clientes`, `como-funciona`, `features`,
   `admin`, `diferenciacion`, `advisor`, `pagina-web`, `testimonials`, `testimonials_carousel`,
   `menu_showcase`, `pricing`, `preguntas` y `sobre-nosotros`. En las tarjetas de precios, los
@@ -412,3 +417,6 @@ Los cambios en Analytics o en Meta los hace Fede, o Claude in Chrome con su perm
     `signup_started` y `lead_created`), todas solo con el marketing aceptado.
 - **21-11-2026, clics en los CTA del blog en Umami:** `BlogUmamiEvents` y los atributos
   `data-cta-slot` (apartado 4). No cambian GA4, GTM ni la home.
+- **30-11-2026, CTA a mitad y barra fija en móvil del blog:** sitios `mitad` y `barra` en Umami y
+  `location` `blog-mitad` y `blog-barra` en los eventos de siempre (`nav_click` del Advisor,
+  `outbound_click` de WhatsApp y Maestro). Sin eventos nuevos ni cambios en GTM.

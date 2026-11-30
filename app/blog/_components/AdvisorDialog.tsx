@@ -20,6 +20,12 @@ const AdvisorWidget = dynamic(() => import("@/components/AdvisorWidget").then((m
 })
 
 const OpenAdvisorContext = createContext<() => void>(() => {})
+const AdvisorOpenContext = createContext(false)
+
+/** Whether the Advisor dialog is open: the mobile CTA bar steps aside while it is. */
+export function useAdvisorOpen(): boolean {
+  return useContext(AdvisorOpenContext)
+}
 
 /**
  * One Advisor instance per page, mounted only while the dialog is open: the widget loads
@@ -39,7 +45,7 @@ export function AdvisorDialogProvider({ children }: { children: ReactNode }) {
 
   return (
     <OpenAdvisorContext.Provider value={openAdvisor}>
-      {children}
+      <AdvisorOpenContext.Provider value={open}>{children}</AdvisorOpenContext.Provider>
       <Dialog
         open={open}
         onOpenChange={(nextOpen, details) => {
