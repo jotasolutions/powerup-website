@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <title>Un tique de caja con un total destacado, dividido entre tres comensales</title>
+  <rect width="400" height="300" rx="24" fill="#FFFFFF"/>
+  <!-- Receipt -->
+  <path d="M60 40 h130 v200 l-13 -10 l-13 10 l-13 -10 l-13 10 l-13 -10 l-13 10 l-13 -10 l-13 10 l-13 -10 l-13 10z" fill="#DFFFEA" stroke="#334155" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="82" y="62" width="86" height="12" rx="6" fill="#334155"/>
+  <g fill="#94A3B8">
+    <rect x="82" y="94" width="60" height="9" rx="4.5"/>
+    <rect x="82" y="116" width="76" height="9" rx="4.5"/>
+    <rect x="82" y="138" width="52" height="9" rx="4.5"/>
+    <rect x="82" y="160" width="68" height="9" rx="4.5"/>
+  </g>
+  <rect x="82" y="186" width="86" height="24" rx="8" fill="#50B27F"/>
+  <!-- Divide sign -->
+  <circle cx="228" cy="128" r="4" fill="#334155"/>
+  <rect x="216" y="138" width="24" height="4" rx="2" fill="#334155"/>
+  <circle cx="228" cy="152" r="4" fill="#334155"/>
+  <!-- Diners -->
+  <g fill="#3482AA">
+    <circle cx="290" cy="104" r="14"/><rect x="272" y="122" width="36" height="26" rx="13"/>
+    <circle cx="336" cy="104" r="14"/><rect x="318" y="122" width="36" height="26" rx="13"/>
+    <circle cx="313" cy="170" r="14"/><rect x="295" y="188" width="36" height="26" rx="13"/>
+  </g>
+</svg>

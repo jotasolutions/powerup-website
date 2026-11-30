@@ -53,6 +53,8 @@ Dos consejos para que la cifra sirva de algo:
 - Usa siempre el mismo criterio: con o sin IVA, por comensal o por ticket.
 - Compara periodos parecidos: un sábado con otro sábado, no con un martes.
 
+Cómo calcularlo por turno, con o sin IVA y qué cifra es normal, en [cómo calcular el ticket medio de un restaurante](/blog/ticket-medio-restaurante).
+
 ## 1. Coloca al principio y al final de cada sección lo que quieres vender
 
 El orden de la carta influye en lo que se pide. Un estudio publicado en *Judgment and Decision Making* lo comprobó en el laboratorio y en una cafetería real de Tel Aviv. Los productos colocados al principio o al final de su sección se eligieron más que los del medio: hasta el doble en algunos casos.
