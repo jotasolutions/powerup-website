@@ -35,7 +35,7 @@ fuentes:
     url: "https://support.google.com/business/answer/9455840?hl=es"
 ---
 
-Cuando alguien busca dónde comer y encuentra tu restaurante en Google, la ficha le enseña, además de la dirección y las reseñas, lo que ofreces en la pestaña «Menú». Así puede decidir desde casa. Si esa carta está desfasada, llega esperando platos o precios que ya no tienes.
+Cuando alguien busca dónde comer y encuentra tu restaurante en Google, la ficha le enseña, además de la dirección y [las reseñas](/blog/responder-resenas-google-restaurante), lo que ofreces en la pestaña «Menú». Así puede decidir desde casa. Si esa carta está desfasada, llega esperando platos o precios que ya no tienes.
 
 ## Dónde sale la carta en Google
 
