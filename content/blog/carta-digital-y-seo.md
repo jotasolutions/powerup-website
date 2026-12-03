@@ -111,7 +111,7 @@ Cuando alguien le pregunta a ChatGPT dónde comer, puede buscar en internet y re
 
 - **Deja pasar a su rastreador.** OpenAI explica que su búsqueda usa un rastreador llamado OAI-SearchBot y que las webs que lo bloquean en su archivo robots.txt no aparecen en sus respuestas, como mucho como un simple enlace. Recomienda permitirlo, y los cambios tardan unas 24 horas en aplicarse. Es distinto de GPTBot, el que se usa para entrenar sus modelos.
 - **Dale texto que pueda citar:** platos, precios, horarios, si tienes menú del día o carta en otros idiomas.
-- **Cuida las reseñas.** Los clientes las leen antes de elegir, y forman parte de lo que una IA puede encontrar sobre ti.
+- **Cuida las reseñas.** Los clientes las leen antes de elegir, y forman parte de lo que una IA puede encontrar sobre ti. Cómo contestarlas, en [cómo responder a las reseñas de Google](/blog/responder-resenas-google-restaurante).
 
 Nadie puede garantizar que una IA te recomiende. Lo que sí está en tu mano es que pueda leerte.
 
