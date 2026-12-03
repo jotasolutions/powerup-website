@@ -125,6 +125,6 @@ Fissa il tuo obiettivo partendo dai tuoi numeri di oggi e segui i piatti che si 
 
 ## Aggiornare i prezzi nel menù
 
-Quando il food cost ti dice di cambiare un prezzo, il menù di carta va ristampato. Con un menù digitale lo cambi subito. Con il piano Free di PowerUp Menu cambi prezzi, piatti e disponibilità al momento, dallo smartphone, con fino a 3 lingue e gli allergeni per ogni piatto: ne parliamo in [menù digitale gratis](/it/blog/menu-digitale-gratis) e in [allergeni nel menù del ristorante](/it/blog/allergeni-menu-ristorante).
+Quando il food cost ti dice di cambiare un prezzo, calcolalo come spieghiamo in [come calcolare il prezzo di un piatto](/it/blog/prezzo-piatto-ristorante). Poi il menù di carta va ristampato. Con un menù digitale lo cambi subito. Con il piano Free di PowerUp Menu cambi prezzi, piatti e disponibilità al momento, dallo smartphone, con fino a 3 lingue e gli allergeni per ogni piatto: ne parliamo in [menù digitale gratis](/it/blog/menu-digitale-gratis) e in [allergeni nel menù del ristorante](/it/blog/allergeni-menu-ristorante).
 
 PowerUp Menu non gestisce ordini né pagamenti: l'ordine lo prende sempre il cameriere. Se vuoi sapere cosa migliorare nel tuo menù, puoi [farlo valutare gratis](/it#advisor): siamo a Valencia, ma parliamo la tua lingua.
