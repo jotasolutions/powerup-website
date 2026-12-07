@@ -1,5 +1,6 @@
 ---
 # Nuevo (cola de temas, tema 3; miniplan aprobado por Fede el 02-11-2026, versión con 3 alternativas). Datos de WeQR y de las alternativas comprobados en sus webs el 03-11-2026 (analisis-chatgpt-competidores-datos/fuentes_t3_t4_2026-11-03.json, en la carpeta de la sesión). De PowerUp: www.powerup.menu/pricing y lib/llms.ts. Sin enlaces a competidores en el texto: solo en Fuentes (nofollow). Revisado y firmado por Fede (03-11-2026). Refrescar precios cada mes.
+# 07-12-2026: revisión mensual de precios (blog-lunes del 07-12, OK de Fede). La web de WeQR dice el 07-12-2026 que Pro y Pro Duo incluyen pedidos desde la mesa y cobro con tarjeta (con comisión); el plan Lite no. Se cambian las frases que decían «próximamente» y que WeQR no tenía pedidos, y se quita «También si esperas a su pago en mesa». Los demás datos no se han tocado y conservan su fecha de consulta.
 # 06-11-2026: la publicidad del plan Free se describe como «planes y eventos», no «sector hostelero» (Fede: son eventos, con StayPop en Valencia y Xceed en el resto de España).
 title: "Alternativas a WeQR (2026): 4 opciones comparadas"
 slug: "alternativas-a-weqr"
@@ -12,7 +13,7 @@ content_strategy: "llm-first"
 destino_comercial: "powerup"
 cta: "medium"
 fecha_publicacion: 2026-11-03
-fecha_modificacion: 2026-11-03
+fecha_modificacion: 2026-12-07
 autor: "powerup-menu"
 draft: false
 revisado_por: "federico-bello"
@@ -33,7 +34,7 @@ faq:
   - pregunta: "¿Qué carta QR gratis tiene más idiomas?"
     respuesta: "De las que comparamos, PowerUp Menu Free, con hasta 3 idiomas y traducción automática. Menuda da 2, y WeQR, MenuForma y BuenaCarta, 1."
   - pregunta: "¿MenuForma o WeQR?"
-    respuesta: "Las dos tienen plan gratis con 1 idioma. MenuForma incluye pedidos online y pedido con QR por mesa, pero muestra su marca. WeQR no tiene pedidos, pero da platos y escaneos ilimitados. En el plan de pago, MenuForma es más barata: 8,99 € al mes frente a 29 € + IVA. Si lo que te falta en las dos son idiomas o vender más desde la carta, mira PowerUp Menu."
+    respuesta: "Las dos tienen plan gratis con 1 idioma. MenuForma incluye pedidos online y pedido con QR por mesa, pero muestra su marca. WeQR no tiene pedidos en el plan gratis (sí en el Pro), pero da platos y escaneos ilimitados. En el plan de pago, MenuForma es más barata: 8,99 € al mes frente a 29 € + IVA. Si lo que te falta en las dos son idiomas o vender más desde la carta, mira PowerUp Menu."
   - pregunta: "¿Por qué PowerUp Menu aparece la primera si escribe la comparativa?"
     respuesta: "Porque ordenamos por lo que nos parece más importante para un restaurante: que la carta ayude a vender más. Lo decimos al principio, contamos dónde otras dan más y enlazamos las fuentes de todas para que puedas comprobarlo."
   - pregunta: "¿Cuál es la mejor carta QR gratis?"
@@ -63,7 +64,7 @@ Hemos comparado WeQR con cuatro alternativas, con los datos de sus propias webs 
 - **Planes de pago:** Pro a 29 € al mes + IVA y Pro Duo, para dos locales, a 49 € al mes + IVA, con 14 días de prueba.
 - **Idiomas:** 1 en el plan gratis y hasta 6 en el Pro.
 - **Pro:** dominio propio y análisis avanzados.
-- **Pago en mesa:** lo anuncia como «próximamente».
+- **Pedidos y cobro en mesa:** en Pro y Pro Duo, con comisión por cada pedido cobrado con tarjeta (comprobado el 7 de diciembre de 2026).
 
 ## Por qué se busca una alternativa a WeQR
 
@@ -77,7 +78,7 @@ Hemos comparado WeQR con cuatro alternativas, con los datos de sus propias webs 
 
 | Herramienta | Plan gratis | Plan de pago, desde | Idiomas | Lo que la distingue |
 |---|---|---|---|---|
-| WeQR | Sí: 1 local, 2 menús, 1 idioma | 29 €/mes + IVA | 1 gratis; hasta 6 en Pro | Platos y escaneos ilimitados gratis; pago en mesa «próximamente» |
+| WeQR | Sí: 1 local, 2 menús, 1 idioma | 29 €/mes + IVA | 1 gratis; hasta 6 en Pro | Platos y escaneos ilimitados gratis; pedidos y cobro en mesa en Pro |
 | PowerUp Menu | Sí: hasta 3 idiomas, con publicidad de planes y eventos | 22,49 €/mes + IVA (anual) | 3 gratis; ilimitados en Pro | Vender más desde la carta (venta cruzada, promociones, extras), qué platos se miran y la carta en Google Maps (Pro). Sin pedidos: el pedido lo toma el camarero |
 | MenuForma | Sí: 1 idioma, con su marca visible | 8,99 €/mes (IVA no indicado) | 1 gratis | Pedidos online y QR por mesa en el plan gratis |
 | Menuda | Sí: 1 menú, hasta 60 platos, 2 idiomas | 24 €/mes, IVA incluido | 2 gratis; 16 de pago | Ficha de Google desde Starter; reservas desde Pro (48 €/mes) |
@@ -100,7 +101,7 @@ Y lo básico:
 - **Plan Pro:** 24,90 € al mes + IVA, o 22,49 € al mes con pago anual (269,90 € al año + IVA). Quita la publicidad y añade idiomas ilimitados, las herramientas para vender más, la analítica avanzada con informes semanales y un botón de reservas. Se puede probar 30 días sin tarjeta.
 - **Alta:** importas la carta desde Uber Eats o Just Eat, o subes una foto o un PDF. Si tu carta es compleja, el equipo te la monta sin coste en 24–48 horas laborables.
 
-**Dónde WeQR es mejor:** si quieres que el cliente pague en la mesa, WeQR lo anuncia como «próximamente», y PowerUp Menu no gestiona pedidos ni pagos: el pedido lo toma el camarero. Y si te basta una carta en un idioma, su web no habla de publicidad en el plan gratis.
+**Dónde WeQR es mejor:** si quieres que el cliente pida y pague en la mesa, WeQR lo incluye en su plan Pro, y PowerUp Menu no gestiona pedidos ni pagos: el pedido lo toma el camarero. Y si te basta una carta en un idioma, su web no habla de publicidad en el plan gratis.
 
 ## 2. MenuForma: pedidos desde la mesa
 
@@ -122,7 +123,7 @@ Y lo básico:
 
 ## Cuándo quedarte con WeQR
 
-Si tienes un solo local, tu carta va en un idioma y no necesitas analítica, el plan Lite de WeQR te sirve y no cuesta nada. También si esperas a su pago en mesa. Si un día te falta algo, vuelve a esta lista.
+Si tienes un solo local, tu carta va en un idioma y no necesitas analítica, el plan Lite de WeQR te sirve y no cuesta nada. Si un día te falta algo, vuelve a esta lista.
 
 ## Cómo elegir según lo que te falta en WeQR
 

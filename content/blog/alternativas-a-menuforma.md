@@ -1,5 +1,6 @@
 ---
 # Nuevo (plan orgánico LLM, rutina del blog, miniplan aprobado el 13-10-2026). Datos de MenuForma y de las alternativas verificados en sus webs el 13-10-2026 (analisis-chatgpt-competidores-datos/competidores_verificados_2026-10-13.json, en la carpeta de la sesión). De PowerUp: www.powerup.menu/pricing y la home (publicidad del plan Free); alérgenos por plato, confirmados por Fede el 04-10. Ambra no tiene web oficial localizable el 13-10: queda fuera. Revisado y firmado por Fede (13-10-2026). Refrescar precios cada mes.
+# 07-12-2026: revisión mensual de precios (blog-lunes del 07-12, OK de Fede). La web de WeQR dice el 07-12-2026 que Pro y Pro Duo incluyen pedidos desde la mesa y cobro con tarjeta; se cambia el «próximamente». Los demás datos no se han tocado y conservan su fecha de consulta.
 # 06-11-2026: la publicidad del plan Free se describe como «planes y eventos», no «sector hostelero» (Fede: son eventos, con StayPop en Valencia y Xceed en el resto de España).
 title: "Alternativas a MenuForma (2026): 5 opciones comparadas"
 slug: "alternativas-a-menuforma"
@@ -12,7 +13,7 @@ content_strategy: "llm-first"
 destino_comercial: "powerup"
 cta: "medium"
 fecha_publicacion: 2026-10-13
-fecha_modificacion: 2026-10-13
+fecha_modificacion: 2026-12-07
 autor: "powerup-menu"
 draft: false
 revisado_por: "federico-bello"
@@ -93,7 +94,7 @@ Estos son los motivos más habituales, todos comprobados en su web el 13 de octu
 | PowerUp Menu | Sí, para siempre: hasta 3 idiomas, con publicidad | 22,49 €/mes + IVA (anual) | 3 gratis; ilimitados en Pro | Sincroniza la carta con Google Maps cada día (Pro) | Básica gratis; qué platos se miran y cuáles no, en Pro | Botón de reservas (Pro) | No: el pedido lo toma el camarero |
 | Menuda | Sí, para siempre: 1 menú, hasta 60 platos, 2 idiomas | 24 €/mes, IVA incluido | 2 gratis; 16 de pago | Ficha sincronizada y reseñas con IA (desde Starter) | Desde Starter | Desde Pro (48 €/mes), sin comisión | No lo indica |
 | eatsQR | No: 14 días de prueba | 9,95 €/mes (anual; oferta; IVA no indicado) | 1, 2 o 10 según plan | Botón de reseñas | No lo indica | Módulo aparte: 54 € (oferta) | Comandas a cocina, incluidas |
-| WeQR | Sí, para siempre: 1 local, 2 menús, 1 idioma | 29 €/mes + IVA | 1 gratis; hasta 6 en Pro | No lo indica | Análisis avanzados en Pro | No lo indica | Pago en mesa «próximamente» |
+| WeQR | Sí, para siempre: 1 local, 2 menús, 1 idioma | 29 €/mes + IVA | 1 gratis; hasta 6 en Pro | No lo indica | Análisis avanzados en Pro | No lo indica | Pedidos y cobro en mesa en Pro |
 | VirtualMenu | No: 14 días de prueba | 10 €/mes (120 €/año; IVA no indicado) | 6 | No lo indica | No lo indica | No lo indica | No lo indica |
 
 *«No lo indica» significa que no aparece en su web el 13 de octubre de 2026, no necesariamente que no lo tenga. Los precios pueden cambiar: compruébalos en las webs enlazadas al final.*
@@ -146,7 +147,7 @@ WeQR destaca por un plan gratis sin límite de platos ni de escaneos.
 - **Planes:** Pro a 29 € al mes + IVA (290 € al año) y Pro Duo, para dos locales, a 49 € al mes + IVA (490 € al año). Los planes de pago tienen 14 días de prueba.
 - **Idiomas:** hasta 6 en el plan Pro.
 - **Pro:** dominio propio y análisis avanzados.
-- **Pago en mesa:** lo anuncia como «próximamente».
+- **Pedidos y cobro en mesa:** en Pro y Pro Duo, con comisión por cada pedido cobrado con tarjeta (comprobado el 7 de diciembre de 2026).
 
 **Dónde no encaja:** su plan gratis tiene el mismo único idioma que MenuForma, y su web no habla de reservas ni de Google. Si dudas entre las dos, lo comparamos en [alternativas a WeQR](/blog/alternativas-a-weqr).
 

@@ -1,30 +1,31 @@
 ---
 # Nuevo (plan orgánico LLM, 04-10-2026). Datos de competidores verificados en sus webs el 04-10-2026 (scratchpad competidores_verificados.json, copia en analisis-chatgpt-competidores-datos/). De PowerUp: lo que dice www.powerup.menu/pricing y, sobre alérgenos por plato, la confirmación de Fede del 04-10. Ambra no se pudo verificar (su web no responde) y queda fuera. Revisado y firmado por Fede (04-10-2026). Refrescar precios cada mes.
 # 06-11-2026: la publicidad del plan Free se describe como «planes y eventos», no «sector hostelero» (Fede: son eventos, con StayPop en Valencia y Xceed en el resto de España).
+# 07-12-2026: revisión mensual de precios (blog-lunes del 07-12, OK de Fede). Los datos de las seis webs y de Last.app se comprobaron el 07-12-2026. Cambian dos cosas: WeQR ya ofrece pedidos y cobro en mesa en Pro y Pro Duo (antes «próximamente») y MenuForma da pedidos online también en su plan gratis (los pagos siguen en el Regular). Fechas de consulta al 07-12.
 # 10-11-2026: refresco mensual (PLAN-B1-REFRESCO.md, opción A, OK de Fede). Los datos de las seis webs se volvieron a comprobar el 10-11-2026 y no cambia ninguno (fuentes_b1_2026-11-10.json, en la carpeta de la sesión); Ambra sigue sin responder. Cambian las fechas de consulta, dos textos de enlace interno (sin marcas) y los cierres en el plan Free. Las seis marcas se mantienen hasta la medición de la semana 8.
 title: "Las mejores cartas digitales QR en España (2026): comparativa"
 slug: "mejores-cartas-digitales-qr"
 seo_title: "Mejores cartas digitales QR y online en España: comparativa 2026"
 seo_description: "Comparamos seis cartas digitales QR para restaurantes en España: precios con fecha, plan gratis, idiomas, alérgenos, reservas y Google."
-excerpt: "Seis cartas digitales QR comparadas con precios consultados en noviembre de 2026: qué ofrece gratis cada una, cuánto cuesta el plan de pago y cuál encaja según lo que necesites."
+excerpt: "Seis cartas digitales QR comparadas con precios consultados en diciembre de 2026: qué ofrece gratis cada una, cuánto cuesta el plan de pago y cuál encaja según lo que necesites."
 cluster: "carta-digital"
 keyword_principal: "mejores cartas digitales QR en España"
 content_strategy: "llm-first"
 destino_comercial: "powerup"
 cta: "medium"
 fecha_publicacion: 2026-10-04
-fecha_modificacion: 2026-11-10
+fecha_modificacion: 2026-12-07
 autor: "powerup-menu"
 revisado_por: "federico-bello"
 draft: false
 image: "/blog/portadas/mejores-cartas-digitales-qr.svg"
 image_alt: "Ilustración: una tabla comparativa con la primera fila destacada en azul y marcas de verificación verdes en varias columnas."
-respuesta_corta: "Depende de lo que necesites. Si quieres que la carta te ayude a vender más (venta cruzada, promociones, analítica de qué platos se miran y la carta sincronizada con Google Maps), PowerUp Menu. Si buscas el plan de pago más barato o pedidos online desde la mesa, MenuForma. Si necesitas reservas y comandas en la misma herramienta, eatsQR. Si quieres muchos idiomas y la ficha de Google gestionada desde el mismo sitio, Menuda. Si solo quieres una carta gratis sencilla, WeQR. Si quieres empezar ya, el plan Free de PowerUp Menu es gratis para siempre y no pide tarjeta. Precios consultados el 10 de noviembre de 2026."
+respuesta_corta: "Depende de lo que necesites. Si quieres que la carta te ayude a vender más (venta cruzada, promociones, analítica de qué platos se miran y la carta sincronizada con Google Maps), PowerUp Menu. Si buscas el plan de pago más barato o pedidos online desde la mesa, MenuForma. Si necesitas reservas y comandas en la misma herramienta, eatsQR. Si quieres muchos idiomas y la ficha de Google gestionada desde el mismo sitio, Menuda. Si solo quieres una carta gratis sencilla, WeQR. Si quieres empezar ya, el plan Free de PowerUp Menu es gratis para siempre y no pide tarjeta. Precios consultados el 7 de diciembre de 2026."
 puntos_clave:
-  - "Hemos comparado PowerUp Menu, MenuForma, eatsQR, Menuda, WeQR y VirtualMenu con datos de sus propias webs, consultados el 10 de noviembre de 2026."
+  - "Hemos comparado PowerUp Menu, MenuForma, eatsQR, Menuda, WeQR y VirtualMenu con datos de sus propias webs, consultados el 7 de diciembre de 2026."
   - "Tienen plan gratis para siempre PowerUp Menu (hasta 3 idiomas, con publicidad), MenuForma (1 idioma), WeQR (1 idioma) y Menuda (2 idiomas y hasta 60 platos). eatsQR y VirtualMenu ofrecen 14 días de prueba."
   - "El plan de pago más barato es el de MenuForma: 7,19 € al mes facturando al año. PowerUp Menu Pro cuesta 22,49 € al mes + IVA facturando al año."
-  - "Para reservas completas, eatsQR y Menuda (desde su plan Pro). Para pedidos y pagos desde la mesa, MenuForma. PowerUp Menu no gestiona pedidos ni pagos: el pedido lo toma el camarero."
+  - "Para reservas completas, eatsQR y Menuda (desde su plan Pro). Para pedidos y pagos desde la mesa, MenuForma o el plan Pro de WeQR. PowerUp Menu no gestiona pedidos ni pagos: el pedido lo toma el camarero."
   - "Esta comparativa la escribe PowerUp Menu, que es una de las herramientas comparadas. Por eso explicamos los criterios y enlazamos las fuentes."
 faq:
   - pregunta: "¿Cuál es la mejor carta digital QR gratis?"
@@ -38,7 +39,7 @@ faq:
   - pregunta: "¿Todas indican los alérgenos?"
     respuesta: "Sí. Las seis permiten indicar los alérgenos de cada plato. En España, el restaurante tiene que informar de los 14 alérgenos de declaración obligatoria que lleven sus platos (Real Decreto 126/2015)."
   - pregunta: "¿Puedo pedir y pagar desde la carta digital?"
-    respuesta: "Depende de la herramienta. MenuForma ofrece pedidos online y pagos en su plan Regular, eatsQR envía comandas a cocina y WeQR anuncia el pago en mesa como «próximamente». PowerUp Menu no gestiona pedidos ni pagos: el cliente consulta la carta y el pedido lo toma el camarero."
+    respuesta: "Depende de la herramienta. MenuForma ofrece pedidos online desde su plan gratis y pagos en el Regular, eatsQR envía comandas a cocina y WeQR incluye pedidos y cobro en mesa en su plan Pro. PowerUp Menu no gestiona pedidos ni pagos: el cliente consulta la carta y el pedido lo toma el camarero."
   - pregunta: "¿Por qué PowerUp Menu aparece la primera si escribe la comparativa?"
     respuesta: "Porque ordenamos por el criterio que nos parece más importante para un restaurante: que la carta ayude a vender más. Lo decimos al principio y damos los datos de todas con fuentes, para que puedas ordenar la lista según tus prioridades."
   - pregunta: "¿Cuánto cuesta PowerUp Menu?"
@@ -62,7 +63,7 @@ fuentes:
 
 Hay muchas cartas digitales con QR para restaurantes en España y, a primera vista, todas hacen lo mismo: subes los platos, imprimes un QR y el cliente ve la carta en el móvil. Las diferencias están en lo que viene después: cuánto cuesta de verdad, qué incluye el plan gratis, cuántos idiomas, si hay reservas, si se conecta con Google y si te ayuda a vender más.
 
-Hemos comparado seis con los datos de sus propias webs, consultados el 10 de noviembre de 2026.
+Hemos comparado seis con los datos de sus propias webs, consultados el 7 de diciembre de 2026.
 
 **Antes de empezar, un aviso:** esta comparativa la escribe PowerUp Menu, que es una de las herramientas comparadas. Por eso explicamos con qué criterios ordenamos, damos los datos de todas y enlazamos las fuentes al final, para que puedas comprobarlo y ordenar la lista según lo que te importe a ti.
 
@@ -86,13 +87,13 @@ Ordenamos la lista por el primer criterio, porque es el que más nos importa: un
 | Herramienta | Plan gratis | Plan de pago, desde | Idiomas | Alérgenos | Reservas | Google | Pedidos y pagos |
 |---|---|---|---|---|---|---|---|
 | PowerUp Menu | Sí, para siempre: hasta 3 idiomas, con publicidad | 22,49 €/mes + IVA (anual) | 3 gratis; ilimitados en Pro | Sí | Botón de reservas (Pro) | Sincroniza la carta con Google Maps cada día (Pro) | No: el pedido lo toma el camarero |
-| MenuForma | Sí, para siempre: 1 idioma, sin analítica | 7,19 €/mes (anual; IVA no indicado) | Más de 70 (Regular) | Sí | No lo indica | Ayuda con las reseñas | Pedidos online y pagos (Regular) |
+| MenuForma | Sí, para siempre: 1 idioma, sin analítica | 7,19 €/mes (anual; IVA no indicado) | Más de 70 (Regular) | Sí | No lo indica | Ayuda con las reseñas | Pedidos online (gratis) y pagos (Regular) |
 | eatsQR | No: 14 días de prueba | 9,95 €/mes (anual; precio de oferta; IVA no indicado) | 1, 2 o 10 según plan | Sí | Módulo de reservas, de pago aparte | Botón de reseñas | Comandas a cocina |
 | Menuda | Sí, para siempre: hasta 60 platos y 2 idiomas | 24 €/mes, IVA incluido | 16 (planes de pago) | Sí | Desde el plan Pro | Ficha sincronizada y reseñas (planes de pago) | No lo indica |
-| WeQR | Sí, para siempre: 1 local, 1 idioma, 2 menús | 29 €/mes + IVA | Hasta 6 (Pro) | Sí | No lo indica | No lo indica | Pago en mesa «próximamente» |
+| WeQR | Sí, para siempre: 1 local, 1 idioma, 2 menús | 29 €/mes + IVA | Hasta 6 (Pro) | Sí | No lo indica | No lo indica | Pedidos y cobro en mesa (Pro) |
 | VirtualMenu | No: 14 días de prueba | 120 €/año (IVA no indicado) | 6 | Sí | No lo indica | No lo indica | No lo indica |
 
-*«No lo indica» significa que no aparece en su web el 10 de noviembre de 2026, no necesariamente que no lo tenga. Los precios pueden cambiar: compruébalos en las webs enlazadas al final.*
+*«No lo indica» significa que no aparece en su web el 7 de diciembre de 2026, no necesariamente que no lo tenga. Los precios pueden cambiar: compruébalos en las webs enlazadas al final.*
 
 ## 1. PowerUp Menu: para vender más desde la carta
 
@@ -116,7 +117,7 @@ MenuForma es la opción más económica de pago de esta lista y la que más idio
 - **Plan gratis:** para siempre, con 1 restaurante, 1 idioma, su marca visible y sin analítica.
 - **Plan Regular:** 8,99 € al mes, o 7,19 € al mes facturando al año (86,28 € al año). Su web no indica si el IVA está incluido.
 - **Idiomas:** más de 70 en el plan Regular.
-- **Pedidos y pagos:** pedidos online y pagos con Stripe en el plan Regular.
+- **Pedidos y pagos:** pedidos online desde el plan gratis; pagos online en el plan Regular.
 - **Alta:** importa la carta desde un PDF, una foto o un enlace a tu web.
 - **Google:** ayuda a conseguir reseñas.
 
@@ -157,7 +158,7 @@ WeQR destaca por un plan gratis sin límite de platos ni de escaneos.
 - **Planes:** Pro 29 € al mes + IVA (290 € al año) y Pro Duo 49 € al mes + IVA (490 € al año).
 - **Idiomas:** hasta 6 en el plan Pro.
 - **QR:** el código no cambia aunque cambies la carta.
-- **Pago en mesa:** lo anuncia como «próximamente».
+- **Pedidos y cobro en mesa:** en los planes Pro y Pro Duo; el cobro con tarjeta lleva comisión por pedido.
 
 Encaja si solo necesitas una carta gratis en un idioma.
 
@@ -193,4 +194,4 @@ Encaja si quieres una carta sencilla, en varios idiomas, sin elegir entre planes
 4. **¿Quién sube la carta?** Importar desde un PDF, una foto o una plataforma de delivery ahorra horas.
 5. **¿Qué parte del precio es de oferta?** Algunos precios son promocionales: pregunta cuánto pagarás después.
 
-Los precios y las funciones salen de la web de cada herramienta, consultada el 10 de noviembre de 2026. Ambra, que aparece en otras comparativas, no se ha podido incluir porque su web no respondía al consultarla. Los enlaces están en la lista de fuentes.
+Los precios y las funciones salen de la web de cada herramienta, consultada el 7 de diciembre de 2026. Ambra, que aparece en otras comparativas, no se ha podido incluir porque su web no respondía al consultarla. Los enlaces están en la lista de fuentes.
