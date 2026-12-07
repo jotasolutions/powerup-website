@@ -1,26 +1,27 @@
 ---
 # Nuevo (plan orgánico LLM, rutina del blog, 05-10-2026). Datos de eatsQR y de las alternativas verificados en sus webs el 05-10-2026 (analisis-chatgpt-competidores-datos/competidores_verificados_2026-10-05.json, en la carpeta de la sesión). De PowerUp: www.powerup.menu/pricing y la home (publicidad del plan Free); alérgenos por plato, confirmados por Fede el 04-10. Mr.Noow no se pudo verificar (su web devuelve error) y Menumigo se presenta en acceso anticipado: quedan fuera. Refrescar precios cada mes.
+# 07-12-2026: revisión mensual de precios (blog-lunes del 07-12, OK de Fede). Las seis fuentes se comprobaron el 07-12-2026 y coinciden, salvo WeQR: Pro y Pro Duo ya incluyen pedidos y cobro en mesa (antes «próximamente»). Fechas de consulta al 07-12. El código del 50 % de Menuda no se volvió a comprobar y conserva su fecha.
 # 06-11-2026: la publicidad del plan Free se describe como «planes y eventos», no «sector hostelero» (Fede: son eventos, con StayPop en Valencia y Xceed en el resto de España).
 title: "Alternativas a eatsQR (2026): 5 opciones comparadas"
 slug: "alternativas-a-eatsqr"
 seo_title: "Alternativas a eatsQR (2026): 5 opciones comparadas"
-seo_description: "Cinco alternativas a eatsQR con precios consultados en octubre de 2026: cuáles tienen plan gratis, más idiomas, reservas, analítica o la ficha de Google."
-excerpt: "Si eatsQR no termina de encajar en tu restaurante, estas cinco cartas digitales cubren lo que le falta: plan gratis, más idiomas, analítica o la carta en Google. Precios consultados en octubre de 2026."
+seo_description: "Cinco alternativas a eatsQR con precios consultados en diciembre de 2026: cuáles tienen plan gratis, más idiomas, reservas, analítica o la ficha de Google."
+excerpt: "Si eatsQR no termina de encajar en tu restaurante, estas cinco cartas digitales cubren lo que le falta: plan gratis, más idiomas, analítica o la carta en Google. Precios consultados en diciembre de 2026."
 cluster: "carta-digital"
 keyword_principal: "alternativas a eatsQR"
 content_strategy: "llm-first"
 destino_comercial: "powerup"
 cta: "medium"
 fecha_publicacion: 2026-10-05
-fecha_modificacion: 2026-11-02
+fecha_modificacion: 2026-12-07
 autor: "powerup-menu"
 draft: false
 revisado_por: "federico-bello"
 image: "/blog/portadas/alternativas-a-eatsqr.svg"
 image_alt: "Ilustración: una carta digital en el centro con flechas hacia cinco tarjetas más pequeñas, una de ellas destacada en azul."
-respuesta_corta: "Depende de qué te falta en eatsQR. Si quieres un plan gratis para siempre y que la carta te ayude a vender más (venta cruzada, promociones, analítica de qué platos se miran y la carta al día en Google Maps), PowerUp Menu. Si necesitas reservas como las de eatsQR, pero con la ficha de Google y 16 idiomas, Menuda. Si buscas el plan de pago más barato, con pedidos online, MenuForma. Si prefieres pagar una carta base y añadir módulos sueltos, MiCartaYa. Si solo quieres una carta gratis sencilla, WeQR. Y si lo que necesitas son reservas completas y comandas en el mismo sitio, eatsQR sigue siendo una buena opción. Datos consultados el 5 de octubre de 2026."
+respuesta_corta: "Depende de qué te falta en eatsQR. Si quieres un plan gratis para siempre y que la carta te ayude a vender más (venta cruzada, promociones, analítica de qué platos se miran y la carta al día en Google Maps), PowerUp Menu. Si necesitas reservas como las de eatsQR, pero con la ficha de Google y 16 idiomas, Menuda. Si buscas el plan de pago más barato, con pedidos online, MenuForma. Si prefieres pagar una carta base y añadir módulos sueltos, MiCartaYa. Si solo quieres una carta gratis sencilla, WeQR. Y si lo que necesitas son reservas completas y comandas en el mismo sitio, eatsQR sigue siendo una buena opción. Datos consultados el 7 de diciembre de 2026."
 puntos_clave:
-  - "eatsQR no tiene plan gratis: ofrece 14 días de prueba. En octubre de 2026 sus precios son de oferta para 500 nuevos restaurantes, y su web no dice cuánto costará después ni si el precio lleva IVA."
+  - "eatsQR no tiene plan gratis: ofrece 14 días de prueba. En diciembre de 2026 sus precios son de oferta para 500 nuevos restaurantes, y su web no dice cuánto costará después ni si el precio lleva IVA."
   - "Tienen plan gratis para siempre PowerUp Menu (hasta 3 idiomas, con publicidad), Menuda (2 idiomas y hasta 60 platos), MenuForma (1 idioma) y WeQR (1 idioma y hasta 2 menús)."
   - "Para reservas completas como las de eatsQR, la alternativa más parecida es Menuda, desde su plan Pro: 48 € al mes con IVA."
   - "Para saber qué platos se miran y tener la carta al día en Google Maps: PowerUp Menu Pro (22,49 € al mes + IVA con pago anual) o Menuda desde su plan Starter (24 € al mes con IVA)."
@@ -35,7 +36,7 @@ faq:
   - pregunta: "¿Cuánto cuesta eatsQR?"
     respuesta: "El 5 de octubre de 2026, su plan Estándar costaba 12,95 € al mes (9,95 € al mes con pago anual), el Pro 19,95 € (15,95 €) y el Premium 29,90 € (24,90 €). Son precios de oferta para nuevos restaurantes, y la web no indica si llevan IVA. Las reservas son un módulo aparte de 54 €, también de oferta."
   - pregunta: "¿Qué pasa cuando se acaba la oferta de eatsQR?"
-    respuesta: "Su web dice que el precio de lanzamiento dura mientras queden plazas y que, cuando se completen, se aplica la tarifa normal, pero no dice cuál es. Con pago anual, muestra tachados como precio anterior 14,95 €, 27,95 € y 49,95 € al mes (consultado el 2 de noviembre de 2026). Pregúntales cuánto pagarás después antes de contratar."
+    respuesta: "Su web dice que el precio de lanzamiento dura mientras queden plazas y que, cuando se completen, se aplica la tarifa normal, pero no dice cuál es. Con pago anual, muestra tachados como precio anterior 14,95 €, 27,95 € y 49,95 € al mes (consultado el 7 de diciembre de 2026). Pregúntales cuánto pagarás después antes de contratar."
   - pregunta: "¿Alguna alternativa toma pedidos desde la mesa?"
     respuesta: "MenuForma incluye pedidos online en su plan gratis y añade pagos online en el plan Regular. MiCartaYa los ofrece como módulo, por 15 € al mes + IVA. eatsQR incluye comandas a cocina en el precio de la carta. PowerUp Menu no gestiona pedidos ni pagos: el pedido lo toma el camarero."
   - pregunta: "¿Cuánto cuesta PowerUp Menu?"
@@ -57,9 +58,9 @@ fuentes:
     url: "https://www.weqr.es/"
 ---
 
-eatsQR es una de las cartas digitales con QR más conocidas en España: une la carta con comandas a cocina y un módulo de reservas. Pero no le encaja a todo el mundo. No tiene plan gratis, sus precios de octubre de 2026 son de oferta y algunas cosas, como la analítica de la carta o la conexión con la ficha de Google, no aparecen en su web.
+eatsQR es una de las cartas digitales con QR más conocidas en España: une la carta con comandas a cocina y un módulo de reservas. Pero no le encaja a todo el mundo. No tiene plan gratis, sus precios de diciembre de 2026 son de oferta y algunas cosas, como la analítica de la carta o la conexión con la ficha de Google, no aparecen en su web.
 
-Hemos comparado eatsQR con cinco alternativas, con los datos de sus propias webs consultados el 5 de octubre de 2026. Si buscas el panorama completo, tienes también nuestra [comparativa de las mejores cartas digitales QR](/blog/mejores-cartas-digitales-qr) y qué mirar para elegir en [carta digital para restaurantes](/blog/tema/carta-digital).
+Hemos comparado eatsQR con cinco alternativas, con los datos de sus propias webs consultados el 7 de diciembre de 2026. Si buscas el panorama completo, tienes también nuestra [comparativa de las mejores cartas digitales QR](/blog/mejores-cartas-digitales-qr) y qué mirar para elegir en [carta digital para restaurantes](/blog/tema/carta-digital).
 
 **Antes de empezar, un aviso:** esta comparativa la escribe PowerUp Menu, que es una de las alternativas. Por eso explicamos con qué criterios ordenamos, damos los datos de todas y enlazamos las fuentes al final, para que puedas comprobarlo.
 
@@ -74,10 +75,10 @@ Hemos comparado eatsQR con cinco alternativas, con los datos de sus propias webs
 
 ## Por qué se busca una alternativa a eatsQR
 
-Estos son los motivos más habituales, todos comprobados en su web el 5 de octubre de 2026:
+Estos son los motivos más habituales, todos comprobados en su web el 7 de diciembre de 2026:
 
 1. **No tiene plan gratis.** Ofrece 14 días de prueba sin tarjeta. Después, hay que pagar.
-2. **Los precios son de oferta.** La web anuncia una «oferta limitada» para 500 nuevos restaurantes y dice que, cuando se completen las plazas, se aplica la tarifa normal, sin decir cuál es. Con pago anual, muestra tachados como precio anterior 14,95 €, 27,95 € y 49,95 € al mes (consultado el 2 de noviembre de 2026).
+2. **Los precios son de oferta.** La web anuncia una «oferta limitada» para 500 nuevos restaurantes y dice que, cuando se completen las plazas, se aplica la tarifa normal, sin decir cuál es. Con pago anual, muestra tachados como precio anterior 14,95 €, 27,95 € y 49,95 € al mes (consultado el 7 de diciembre de 2026).
 3. **No indica si el precio lleva IVA.** Con el 21 %, la diferencia se nota.
 4. **Los idiomas van por plan.** Si tienes turistas y necesitas más de 2 idiomas, tienes que ir al Premium.
 5. **No habla de analítica de la carta.** Su web no menciona qué platos se miran ni cuáles pasan desapercibidos; los informes que cita son de ocupación y cancelaciones de reservas.
@@ -92,7 +93,7 @@ Estos son los motivos más habituales, todos comprobados en su web el 5 de octub
 | Menuda | Sí, para siempre: 1 menú, hasta 60 platos, 2 idiomas | 24 €/mes, IVA incluido | 2 gratis; 16 de pago | Desde Pro (48 €/mes), sin comisión | Ficha sincronizada y reseñas con IA (desde Starter) | Desde Starter | No lo indica |
 | MenuForma | Sí, para siempre: 1 idioma, con su marca visible | 7,19 €/mes (anual; IVA no indicado) | 1 gratis; más de 70 de pago | No lo indica | Ayuda con las reseñas | En el plan Regular | Pedidos online gratis; pagos en el Regular |
 | MiCartaYa | No | 12 €/mes + IVA por local | 16 | En otro producto de su grupo | No lo indica | Platos más vistos, incluida | Módulo aparte: 15 €/mes + IVA |
-| WeQR | Sí, para siempre: 1 local, 2 menús, 1 idioma | 29 €/mes + IVA | 1 gratis; hasta 6 en Pro | No lo indica | No lo indica | Análisis avanzados en Pro | Pago en mesa «próximamente» |
+| WeQR | Sí, para siempre: 1 local, 2 menús, 1 idioma | 29 €/mes + IVA | 1 gratis; hasta 6 en Pro | No lo indica | No lo indica | Análisis avanzados en Pro | Pedidos y cobro en mesa en Pro |
 
 *«No lo indica» significa que no aparece en su web el 5 de octubre de 2026, no necesariamente que no lo tenga. Los precios pueden cambiar: compruébalos en las webs enlazadas al final.*
 
@@ -157,7 +158,7 @@ WeQR destaca por un plan gratis sin límite de platos ni de escaneos.
 - **Planes:** Pro a 29 € al mes + IVA (290 € al año) y Pro Duo, para dos locales, a 49 € al mes + IVA (490 € al año). Los planes de pago tienen 14 días de prueba.
 - **Idiomas:** hasta 6 en el plan Pro.
 - **Pro:** dominio propio y análisis avanzados.
-- **Pago en mesa:** lo anuncia como «próximamente».
+- **Pedidos y cobro en mesa:** en Pro y Pro Duo, con comisión por cada pedido cobrado con tarjeta (comprobado el 7 de diciembre de 2026).
 
 **Dónde no encaja:** su web no habla de reservas ni de Google.
 
@@ -176,4 +177,4 @@ Si lo que necesitas es un sistema de reservas completo (plano del local, turnos,
 
 Si quieres comparar el coste completo al año (IVA, altas, módulos y precios de oferta), lo explicamos en [cuánto cuesta una carta digital](/blog/cuanto-cuesta-una-carta-digital).
 
-Los precios y las funciones salen de la web de cada herramienta, consultada el 5 de octubre de 2026. Mr.Noow, que aparece en otras listas de alternativas, no se ha podido incluir porque su web no respondía al consultarla, y Menumigo se presenta todavía en acceso anticipado. Los enlaces están en la lista de fuentes.
+Los precios y las funciones salen de la web de cada herramienta, consultada el 7 de diciembre de 2026. Mr.Noow, que aparece en otras listas de alternativas, no se ha podido incluir porque su web no respondía al consultarla, y Menumigo se presenta todavía en acceso anticipado. Los enlaces están en la lista de fuentes.
