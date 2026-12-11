@@ -127,7 +127,7 @@ Además, en España es una práctica desleal publicar o encargar reseñas falsas
 
 ## La ficha completa, no solo las reseñas
 
-Muchas reseñas malas nacen de una expectativa que no se cumple: un plato que ya no está, un precio que ha cambiado, un horario equivocado. Antes de responderlas, revisa que la ficha diga la verdad: horarios, fotos actuales y la carta al día. Cómo tener la carta al día en Google lo contamos en [tu carta en Google Maps](/blog/carta-en-google-maps).
+Muchas reseñas malas nacen de una expectativa que no se cumple: un plato que ya no está, un precio que ha cambiado, un horario equivocado. Antes de responderlas, revisa que la ficha diga la verdad: horarios, fotos actuales y la carta al día. Qué datos tener completos, y cómo, en [cómo salir en Google Maps con tu restaurante](/blog/como-salir-en-google-maps-restaurante). Cómo tener la carta al día en Google lo contamos en [tu carta en Google Maps](/blog/carta-en-google-maps).
 
 Con [PowerUp Menu](/pricing), en el plan Pro tu carta se sincroniza con tu ficha de Google y se mantiene al día con lo que buscan en Maps. Con el plan gratis, tu carta digital tiene su propia dirección y puedes ponerla como enlace al menú de la ficha. Las reseñas las sigues respondiendo tú: nadie conoce tu local mejor.
 

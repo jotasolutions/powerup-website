@@ -43,6 +43,8 @@ La ficha de tu restaurante, el Perfil de Empresa en Google (antes, Google My Bus
 
 Aparte, la ficha admite un enlace al menú: la dirección de la página donde está tu carta.
 
+Si tu restaurante todavía no tiene ficha, o no sabes si la tiene, empieza por [cómo salir en Google Maps con tu restaurante](/blog/como-salir-en-google-maps-restaurante).
+
 ## De dónde saca Google tu carta
 
 La sección «Menú» no siempre la escribe el restaurante. Según la ayuda de Google, puede salir de:
