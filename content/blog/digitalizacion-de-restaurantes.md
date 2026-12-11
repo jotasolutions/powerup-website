@@ -3,8 +3,8 @@
 # 06-11-2026: la publicidad del plan Free se describe como «planes y eventos», no «sector hostelero» (Fede: son eventos, con StayPop en Valencia y Xceed en el resto de España).
 title: "Digitalización de restaurantes: qué digitalizar y por dónde empezar"
 slug: "digitalizacion-de-restaurantes"
-seo_title: "Digitalización de restaurantes: qué digitalizar primero"
-seo_description: "Qué digitalizar primero en un restaurante: carta, reservas, cobro, facturación y costes, con datos del estudio de SEGITTUR y Hostelería de España de 2026."
+seo_title: "Digitalización de restaurantes: por dónde empezar, paso a paso"
+seo_description: "Guía práctica para el dueño: qué digitalizar primero (carta, reservas, cobro, facturación o costes), cómo elegir la herramienta y cómo saber si ha funcionado."
 excerpt: "Digitalizar un restaurante no es comprar herramientas, sino resolver problemas concretos con ellas. Qué áreas se pueden digitalizar, cómo está el sector y por dónde empezar."
 cluster: "carta-digital"
 keyword_principal: "digitalización de restaurantes"
