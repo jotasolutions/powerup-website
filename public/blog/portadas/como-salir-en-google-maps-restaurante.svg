@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <title>Un mapa con calles y un marcador sobre un restaurante</title>
+  <rect width="400" height="300" rx="24" fill="#FFFFFF"/>
+  <!-- Map -->
+  <rect x="40" y="40" width="320" height="220" rx="18" fill="#DEF8FF" stroke="#334155" stroke-width="3"/>
+  <path d="M40 120 H360 M40 200 H360 M130 40 V260 M260 40 V260" stroke="#FFFFFF" stroke-width="12"/>
+  <path d="M40 120 H360 M40 200 H360 M130 40 V260 M260 40 V260" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="8 8"/>
+  <rect x="150" y="140" width="90" height="44" rx="8" fill="#FFFFFF" stroke="#334155" stroke-width="3"/>
+  <path d="M150 152 h90" stroke="#334155" stroke-width="3"/>
+  <path d="M158 140 l8 -12 h58 l8 12" fill="#FF9800" stroke="#334155" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="186" y="160" width="18" height="24" fill="#94A3B8"/>
+  <!-- Pin -->
+  <path d="M195 62 c-22 0 -36 16 -36 34 c0 24 36 48 36 48 c0 0 36 -24 36 -48 c0 -18 -14 -34 -36 -34z" fill="#3482AA" stroke="#334155" stroke-width="3"/>
+  <circle cx="195" cy="96" r="12" fill="#FFFFFF"/>
+</svg>
