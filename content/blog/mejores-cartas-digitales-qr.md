@@ -194,4 +194,6 @@ Encaja si quieres una carta sencilla, en varios idiomas, sin elegir entre planes
 4. **¿Quién sube la carta?** Importar desde un PDF, una foto o una plataforma de delivery ahorra horas.
 5. **¿Qué parte del precio es de oferta?** Algunos precios son promocionales: pregunta cuánto pagarás después.
 
+Cuando la tengas elegida, cómo montarla paso a paso lo contamos en [cómo crear una carta digital con QR](/blog/carta-digital-con-qr).
+
 Los precios y las funciones salen de la web de cada herramienta, consultada el 7 de diciembre de 2026. Ambra, que aparece en otras comparativas, no se ha podido incluir porque su web no respondía al consultarla. Los enlaces están en la lista de fuentes.
