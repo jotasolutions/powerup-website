@@ -107,7 +107,7 @@ Anche un PDF dietro un QR code si apre sullo smartphone, ma è pensato per la st
 
 - **Prezzi aggiornati.** Il motivo principale per passare al menù digitale è poterli cambiare subito.
 - **Allergeni in ogni piatto.** Il Regolamento UE 1169/2011 rende obbligatoria l'indicazione dei 14 allergeni del suo Allegato II anche per gli alimenti non preimballati. In Italia il D.Lgs. 231/2017 chiede di indicarli prima di servire il piatto, sul menù, su un registro o su un cartello, oppure con un avviso che rimanda al personale. Chi non li indica rischia una sanzione da 3.000 a 24.000 euro. Il menù digitale rende facile tenerli piatto per piatto.
-- **Lingue.** Secondo l'ISTAT, nel 2024 i clienti stranieri hanno fatto circa 254 milioni di presenze nelle strutture ricettive italiane, il 54,5% del totale. I primi paesi sono la Germania (65,3 milioni di presenze) e gli Stati Uniti (23,7 milioni), seguiti da Francia e Regno Unito. Se lavori con i turisti, inglese e tedesco sono un buon punto di partenza.
+- **Lingue.** Secondo l'ISTAT, nel 2024 i clienti stranieri hanno fatto circa 254 milioni di presenze nelle strutture ricettive italiane, il 54,5% del totale. I primi paesi sono la Germania (65,3 milioni di presenze) e gli Stati Uniti (23,7 milioni), seguiti da Francia e Regno Unito. Se lavori con i turisti, inglese e tedesco sono un buon punto di partenza. Come tradurre i piatti senza perderli, in [menù in inglese](/it/blog/menu-in-inglese-ristorante).
 - **Foto** dei piatti che vuoi vendere di più, non di tutti.
 - **Un ordine pensato.** L'ordine delle sezioni e dei piatti influisce su quello che si ordina: i piatti che vuoi vendere di più vanno dove l'occhio arriva prima.
 

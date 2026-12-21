@@ -75,7 +75,7 @@ In tutti e tre i casi, controlla se ti chiedono la carta di credito.
 
 PowerUp Menu è un menù digitale con QR code pensato perché il menù, oltre a mostrare i piatti, ti aiuti a vendere di più. Il piano Free è gratis per sempre e non chiede la carta di credito:
 
-- **Fino a 3 lingue,** con traduzione automatica. Un ristorante in una città d'arte può avere il menù in italiano, inglese e tedesco senza spendere niente.
+- **Fino a 3 lingue,** con traduzione automatica. Un ristorante in una città d'arte può avere il menù in italiano, inglese e tedesco senza spendere niente. Come tradurlo bene lo spieghiamo in [menù in inglese](/it/blog/menu-in-inglese-ristorante).
 - **Allergeni per ogni piatto,** come chiede la legge. Ne parliamo in [allergeni nel menù del ristorante](/it/blog/allergeni-menu-ristorante).
 - **Statistiche di base** su come si usa il menù.
 - **Attivazione semplice:** importi il menù da Uber Eats o Just Eat, oppure carichi una foto o un PDF. Se il menù è complesso, il team te lo prepara gratis in 24–48 ore lavorative.
